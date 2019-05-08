@@ -13,7 +13,9 @@ You should consider upgrading via the 'python -m pip install --upgrade pip' comm
 
 最后使用import xgboost进行验证是否安装成功，不报错即成功。
 
-注意：前提是scipy和numpy这两个库已成功安装，否则import xgboost时会报“拒绝访问的错误”。
+注意：
+(1)提是scipy和numpy这两个库已成功安装，否则import xgboost时会报“拒绝访问的错误”。
+(2)将pycharm的interpreter切换到Anaconda下的python.exe，才可以使用python已安装的package。
 
 
 
