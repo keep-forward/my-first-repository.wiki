@@ -141,9 +141,24 @@ SaleCondition:Condition of sale, 交易条件，类型：类别型
 			print(train.tail())      # 查看后5行数据
 			print(train.head())      # 查看前5行数据
 			print(train.describe())  # 查看DataFrame的基本统计量，数量(count)、均值(mean)、标准差(std)、最小值(min)等
+
+
 			
 		(3)看看各变量对分类标签的影响
 			如性别的影响，通过可视化可以发现，生还的乘客中女性多于男性。
+                （4）绘制特征变量与目标值Y的关系图，查看哪些是离群点，将离群点去除。
+# 绘制图-方法一
+# var = 'GrLivArea'
+# data = pd.concat([train['SalePrice'], train[var]], axis=1)
+# data.plot.scatter(x=var, y='SalePrice', ylim=(0,800000))
+
+# 绘制图-方法二
+plt.scatter(train.GrLivArea, train.SalePrice, c="blue", marker="s")
+plt.title("Looking for outliers")
+plt.xlabel("GrLivArea")
+plt.ylabel("SalePrice")
+plt.show()
+
 
 	3.3 数据预处理（数据清洗-Data Cleaning）
 		(1)补全特征数据/修正数据/创造数据：
